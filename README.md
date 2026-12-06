@@ -31,15 +31,15 @@ Watch the role-based walkthroughs directly below. Each video has playback contro
 
 ### Admin
 
-https://github.com/user-attachments/assets/63341638-6918-4178-9b76-5af9a04daf0b
+https://github.com/user-attachments/assets/fd3f64f7-874e-49c9-b259-562bfcbf0436
+
+### Customer 
+
+https://github.com/user-attachments/assets/c37c68a0-a9a3-49b0-9545-35133e3f775e
 
 ### Support Agent
 
-https://github.com/user-attachments/assets/ecc1bef5-022e-4c1d-bb81-c764afd86af9
-
-### Customer
-
-https://github.com/user-attachments/assets/c46a8e93-2188-4ee4-8af6-f0e8b2583fc1
+https://github.com/user-attachments/assets/99867dfd-09da-4553-870e-6e7199a02c48
 
 
 ## ✨ Key capabilities
