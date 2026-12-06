@@ -141,8 +141,8 @@ You can run the application locally for development or use Docker Compose for a 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/owlnotes666-dot/2.git
-cd 2
+https://github.com/amirshekarrizdev99-dev/ShZ-AI-Customer-Support.git
+
 ```
 
 ### 2. Configure environment variables
